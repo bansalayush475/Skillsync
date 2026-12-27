@@ -1,0 +1,18 @@
+{
+  "name": "skillsync",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/web", "apps/api", "packages/shared"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @skillsync/api\" \"npm run dev -w @skillsync/web\"",
+    "dev:api": "npm run dev -w @skillsync/api",
+    "dev:web": "npm run dev -w @skillsync/web",
+    "build": "npm run build -w @skillsync/api && npm run build -w @skillsync/web",
+    "db:generate": "npm run db:generate -w @skillsync/api",
+    "db:migrate": "npm run db:migrate -w @skillsync/api",
+    "db:studio": "npm run db:studio -w @skillsync/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <meta
+      name="description"
+      content="SkillSync — Where university builders find complementary teammates, launch ambitious projects, and ship real outcomes."
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c8ff3e'/%3E%3Cpath d='M9 11.5L16 7.5L23 11.5L16 15.5L9 11.5Z' fill='%230a0a0b'/%3E%3Cpath d='M9 16.5L16 20.5L23 16.5' stroke='%230a0a0b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M9 21L16 25L23 21' stroke='%230a0a0b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none' opacity='0.55'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>SkillSync — Build Together</title>
+    <script>
+      try {
+        var theme = localStorage.getItem("skillsync-theme");
+        if (theme === "light") {
+          document.documentElement.classList.remove("dark");
+          document.documentElement.classList.add("light");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#0a0a0b] text-zinc-100 antialiased selection:bg-[#c8ff3e]/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+export const SKILL_CATALOG = [
+  "ML",
+  "React",
+  "TypeScript",
+  "Next.js",
+  "Python",
+  "PyTorch",
+  "Node.js",
+  "PostgreSQL",
+  "Supabase",
+  "Rust",
+  "Go",
+  "Figma",
+  "Docker",
+  "GraphQL",
+  "Tailwind CSS",
+  "FastAPI",
+  "Flutter",
+  "Redis",
+  "LangChain",
+] as const;
+
+export const TRACK_MARQUEE = [
+  "HACKATHONS",
+  "RESEARCH LABS",
+  "STUDENT STARTUPS",
+  "OPEN SOURCE",
+  "HARDWARE & IOT",
+  "DESIGN SYSTEMS",
+  "APPLIED AI",
+  "SYSTEMS ENGINEERING",
+] as const;
